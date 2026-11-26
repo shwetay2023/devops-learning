@@ -1,0 +1,9 @@
+this is second file and trying to edit and save
+still editing 
+I think I got it
+
+press i to write 
+then enter text
+cntrl C or press ESC
+then type :wq
+press enter
