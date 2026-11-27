@@ -7,3 +7,5 @@ then enter text
 cntrl C or press ESC
 then type :wq
 press enter
+
+modifying the file after first commit

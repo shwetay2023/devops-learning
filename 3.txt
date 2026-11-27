@@ -1,0 +1,2 @@
+this is third file
+after first commit and push of 1.txt and 2.txt
